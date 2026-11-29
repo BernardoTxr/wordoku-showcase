@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 390">
+<rect width="360" height="390" fill="white"/>
+<title>Solution</title>
+<g font-family="sans-serif" font-size="20" text-anchor="middle" fill="#17212b">
+<text x="180" y="25">Solution</text>
+<text x="36" y="64">P</text>
+<text x="72" y="64">G</text>
+<text x="108" y="64">E</text>
+<text x="144" y="64">I</text>
+<text x="180" y="64">L</text>
+<text x="216" y="64">O</text>
+<text x="252" y="64">S</text>
+<text x="288" y="64">Q</text>
+<text x="324" y="64">C</text>
+<text x="36" y="100">C</text>
+<text x="72" y="100">Q</text>
+<text x="108" y="100">S</text>
+<text x="144" y="100">G</text>
+<text x="180" y="100">P</text>
+<text x="216" y="100">E</text>
+<text x="252" y="100">O</text>
+<text x="288" y="100">I</text>
+<text x="324" y="100">L</text>
+<text x="36" y="136">L</text>
+<text x="72" y="136">I</text>
+<text x="108" y="136">O</text>
+<text x="144" y="136">Q</text>
+<text x="180" y="136">C</text>
+<text x="216" y="136">S</text>
+<text x="252" y="136">E</text>
+<text x="288" y="136">G</text>
+<text x="324" y="136">P</text>
+<text x="36" y="172">G</text>
+<text x="72" y="172">O</text>
+<text x="108" y="172">P</text>
+<text x="144" y="172">S</text>
+<text x="180" y="172">I</text>
+<text x="216" y="172">L</text>
+<text x="252" y="172">C</text>
+<text x="288" y="172">E</text>
+<text x="324" y="172">Q</text>
+<text x="36" y="208">Q</text>
+<text x="72" y="208">E</text>
+<text x="108" y="208">C</text>
+<text x="144" y="208">O</text>
+<text x="180" y="208">G</text>
+<text x="216" y="208">P</text>
+<text x="252" y="208">L</text>
+<text x="288" y="208">S</text>
+<text x="324" y="208">I</text>
+<text x="36" y="244">I</text>
+<text x="72" y="244">S</text>
+<text x="108" y="244">L</text>
+<text x="144" y="244">E</text>
+<text x="180" y="244">Q</text>
+<text x="216" y="244">C</text>
+<text x="252" y="244">P</text>
+<text x="288" y="244">O</text>
+<text x="324" y="244">G</text>
+<text x="36" y="280">E</text>
+<text x="72" y="280">P</text>
+<text x="108" y="280">Q</text>
+<text x="144" y="280">L</text>
+<text x="180" y="280">O</text>
+<text x="216" y="280">G</text>
+<text x="252" y="280">I</text>
+<text x="288" y="280">C</text>
+<text x="324" y="280">S</text>
+<text x="36" y="316">S</text>
+<text x="72" y="316">C</text>
+<text x="108" y="316">I</text>
+<text x="144" y="316">P</text>
+<text x="180" y="316">E</text>
+<text x="216" y="316">Q</text>
+<text x="252" y="316">G</text>
+<text x="288" y="316">L</text>
+<text x="324" y="316">O</text>
+<text x="36" y="352">O</text>
+<text x="72" y="352">L</text>
+<text x="108" y="352">G</text>
+<text x="144" y="352">C</text>
+<text x="180" y="352">S</text>
+<text x="216" y="352">I</text>
+<text x="252" y="352">Q</text>
+<text x="288" y="352">P</text>
+<text x="324" y="352">E</text>
+</g><g stroke="#17212b">
+<path d="M18 40V364 M18 40H342" fill="none" stroke-width="2.5"/>
+<path d="M54 40V364 M18 76H342" fill="none" stroke-width="0.6"/>
+<path d="M90 40V364 M18 112H342" fill="none" stroke-width="0.6"/>
+<path d="M126 40V364 M18 148H342" fill="none" stroke-width="2.5"/>
+<path d="M162 40V364 M18 184H342" fill="none" stroke-width="0.6"/>
+<path d="M198 40V364 M18 220H342" fill="none" stroke-width="0.6"/>
+<path d="M234 40V364 M18 256H342" fill="none" stroke-width="2.5"/>
+<path d="M270 40V364 M18 292H342" fill="none" stroke-width="0.6"/>
+<path d="M306 40V364 M18 328H342" fill="none" stroke-width="0.6"/>
+<path d="M342 40V364 M18 364H342" fill="none" stroke-width="2.5"/>
+</g>
+<text x="180" y="384" font-family="sans-serif" font-size="12" text-anchor="middle" fill="#17212b">Letters: C E G I L O P Q S</text>
+</svg>
